@@ -1,0 +1,1338 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<mapProject>
+  <destinationTerminology>ICD10</destinationTerminology>
+  <destinationTerminologyVersion>2010</destinationTerminologyVersion>
+  <editingCycleBeginDate>2015-01-07T00:00:00-05:00</editingCycleBeginDate>
+  <errorMessages>Gender rule is not relevant</errorMessages>
+  <errorMessages>Map advice assignment is in error</errorMessages>
+  <errorMessages>Gender rule has been omitted</errorMessages>
+  <errorMessages>Map target type assignment is in error</errorMessages>
+  <errorMessages>Map Group has been omitted</errorMessages>
+  <errorMessages>Map rule type assignment is in error</errorMessages>
+  <errorMessages>Other</errorMessages>
+  <errorMessages>Age rule has been omitted</errorMessages>
+  <errorMessages>Map advice missing or incomplete</errorMessages>
+  <errorMessages>Age rule is not relevant</errorMessages>
+  <errorMessages>Sequencing of Map Groups is incorrect</errorMessages>
+  <errorMessages>Mapping Personnel Handbook principle not followed</errorMessages>
+  <errorMessages>Map Group is not relevant</errorMessages>
+  <errorMessages>Target code selection for a map record is in error</errorMessages>
+  <errorMessages>The number of map records per group is incorrect</errorMessages>
+  <groupStructure>true</groupStructure>
+  <id>2</id>
+  <latestPublicationDate>2014-12-26T00:00:00-05:00</latestPublicationDate>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>MAPPED FOLLOWING IHTSDO GUIDANCE</detail>
+    <id>43</id>
+    <name>MAPPED FOLLOWING IHTSDO GUIDANCE</name>
+    <objectId>43</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>MAPPED FOLLOWING WHO GUIDANCE</detail>
+    <id>44</id>
+    <name>MAPPED FOLLOWING WHO GUIDANCE</name>
+    <objectId>44</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>POSSIBLE REQUIREMENT FOR PLACE OF OCCURRENCE</detail>
+    <id>49</id>
+    <name>POSSIBLE REQUIREMENT FOR PLACE OF OCCURRENCE</name>
+    <objectId>49</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>POSSIBLE REQUIREMENT FOR CAUSATIVE AGENT CODE</detail>
+    <id>47</id>
+    <name>POSSIBLE REQUIREMENT FOR CAUSATIVE AGENT CODE</name>
+    <objectId>47</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>POSSIBLE REQUIREMENT FOR ADDITIONAL CODE TO FULLY DESCRIBE DISEASE OR CONDITION</detail>
+    <id>45</id>
+    <name>POSSIBLE REQUIREMENT FOR ADDITIONAL CODE TO FULLY DESCRIBE DISEASE OR CONDITION</name>
+    <objectId>45</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>FIFTH CHARACTER REQUIRED TO FURTHER SPECIFY THE SITE</detail>
+    <id>41</id>
+    <name>FIFTH CHARACTER REQUIRED TO FURTHER SPECIFY THE SITE</name>
+    <objectId>41</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>THIS CODE MAY BE USED IN THE PRIMARY POSITION WHEN THE MANIFESTATION IS THE PRIMARY FOCUS OF CARE</detail>
+    <id>53</id>
+    <name>THIS CODE MAY BE USED IN THE PRIMARY POSITION WHEN THE MANIFESTATION IS THE PRIMARY FOCUS OF CARE</name>
+    <objectId>53</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>THIS CODE IS NOT TO BE USED IN THE PRIMARY POSITION</detail>
+    <id>50</id>
+    <name>THIS CODE IS NOT TO BE USED IN THE PRIMARY POSITION</name>
+    <objectId>50</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>POSSIBLE REQUIREMENT FOR AN EXTERNAL CAUSE CODE</detail>
+    <id>46</id>
+    <name>POSSIBLE REQUIREMENT FOR AN EXTERNAL CAUSE CODE</name>
+    <objectId>46</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>THIS IS AN EXTERNAL CAUSE CODE FOR USE IN A SECONDARY POSITION</detail>
+    <id>51</id>
+    <name>THIS IS AN EXTERNAL CAUSE CODE FOR USE IN A SECONDARY POSITION</name>
+    <objectId>51</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>POSSIBLE REQUIREMENT FOR MORPHOLOGY CODE</detail>
+    <id>48</id>
+    <name>POSSIBLE REQUIREMENT FOR MORPHOLOGY CODE</name>
+    <objectId>48</objectId>
+  </mapAdvice>
+  <mapAdvice isAllowableForNullTarget="false" isComputed="false">
+    <detail>USE AS PRIMARY CODE ONLY IF SITE OF BURN UNSPECIFIED, OTHERWISE USE AS A SUPPLEMENTARY CODE WITH CATEGORIES T20-T29 (Burns)</detail>
+    <id>52</id>
+    <name>USE AS PRIMARY CODE ONLY IF SITE OF BURN UNSPECIFIED, OTHERWISE USE AS A SUPPLEMENTARY CODE WITH CATEGORIES T20-T29 (Burns)</name>
+    <objectId>52</objectId>
+  </mapAdvice>
+  <mapLead>
+    <applicationRole>VIEWER</applicationRole>
+    <email>hazel.brear@hscic.gov.uk</email>
+    <id>75</id>
+    <name>Hazel Brear</name>
+    <objectId>75</objectId>
+    <userName>hbrear</userName>
+  </mapLead>
+  <mapLead>
+    <applicationRole>VIEWER</applicationRole>
+    <email>deborah.seider.shapiro@gmail.com</email>
+    <id>70</id>
+    <name>demo lead</name>
+    <objectId>70</objectId>
+    <userName>demo_lead</userName>
+  </mapLead>
+  <mapLead>
+    <applicationRole>VIEWER</applicationRole>
+    <email>kgi@ihtsdo.org</email>
+    <id>56</id>
+    <name>Kathy Giannangelo</name>
+    <objectId>56</objectId>
+    <userName>kgi</userName>
+  </mapLead>
+  <mapLead>
+    <applicationRole>VIEWER</applicationRole>
+    <email>dmo@ihtsdo.org</email>
+    <id>53</id>
+    <name>Donna Morgan</name>
+    <objectId>53</objectId>
+    <userName>dmo</userName>
+  </mapLead>
+  <mapPrincipleSourceDocument>7/MST_MappingPersonnelHandbook_v2.04.docx</mapPrincipleSourceDocument>
+  <mapPrincipleSourceDocumentName>MappingPersonnelHandbook</mapPrincipleSourceDocumentName>
+  <mapPrinciple>
+    <detail>No Map Rule restrictions for age will be applied in cases where there is a properly classified ICD-10 Map target.&lt;br&gt;Examples:&lt;br&gt;•	“Juvenile arthritis? 239796000 will not be flagged for age context. “Juvenile arthritis? 239796000 maps to M08.99, Juvenile arthritis, unspecified.&lt;br&gt;•	“Juvenile glaucoma? 71111008 will not be flagged for age context. “Juvenile glaucoma? maps to H40.9 Glaucoma, unspecified. &lt;br&gt;&lt;br&gt;1.	Map Rules for age will not be applied to main SNOMED CT concepts that are high-level (greater than 10 descendants) and have a default code in the ICD-10 alphabetical index. &lt;br&gt;The exception would be for those conditions in ICD-10 that include a decisive age range to be considered even before applying a target ICD-10 code at default level, for example, by adding a current age rule for bronchitis (see principle 0025).&lt;br&gt;&lt;br&gt;2.	For those main SNOMED CT concepts that are low-level (less than 10 descendants) a condition related to age of onset may be included in SNOMED CT as a descendant.  &lt;br&gt;If an appropriate age-related condition is included as a descendant, a map rule showing that the mapping of the parent concept is dependent on age of onset is not required.&lt;br&gt;If an age-related condition is not listed as a descendant, then a map rule showing the mapping of the main concept is dependent on age of onset is required.&lt;br&gt;&lt;br&gt;3. The Map Rule for age context should be placed just above the ELSE rule.&lt;br&gt;&lt;br&gt;4.	Definitions for common phases of life will be employed when SNOMED CT or ICD-10 employ descriptive terms. See Appendix 3 for guidance on age ranges.</detail>
+    <id>126</id>
+    <name>MAPPING CONTEXT: AGE OF ONSET</name>
+    <objectId>126</objectId>
+    <principleId>024</principleId>
+    <sectionRef>Mapping SNOMED CT to ICD-10 Technical Specifications Version 2.0, 11.4 Mapping Context: Patient Age at Onset </sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The map advice of POSSIBLE REQUIREMENT FOR CAUSATIVE DISEASE CODE has been changed to POSSIBLE REQUIREMENT FOR CAUSATIVE AGENT CODE.&lt;br&gt;Use this map advice when the SNOMED concept maps to an ICD-10 code that has the following Tabular instructions:&lt;br&gt;-	Use additional code, if desired, to identify infectious agent or disease&lt;br&gt;-	Use additional code (B95-B97), if desired, to identify infectious agent&lt;br&gt;-	Use additional code (B95-B96), if desired, to identify bacterial agent&lt;br&gt;</detail>
+    <id>110</id>
+    <name>POSSIBLE REQUIREMENT FOR CAUSATIVE AGENT CODE</name>
+    <objectId>110</objectId>
+    <principleId>08</principleId>
+    <sectionRef>MST Meeting Minutes 8/3/2012</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>A source concept which identifies origination as a congenital or acquired condition will be mapped to a target of congenital or acquired classification should one exist. If a source concept is general (i.e. does not specify congenital or acquired) the ICD-10 index will be searched for guidance of a default Map member, either 'congenital' or 'acquired'. When a default is provided, this context will be employed to create one appropriate map adding map advice MAPPED FOLLOWING WHO GUIDANCE. When the source concept is general and no default is provided in the ICD-10 index, the map specialist will create map rules relevant for all appropriate targets of congenital and acquired or else “not classifiable? when context information is not available. This is a very rare scenario as ICD-10 almost always provides a default ICD-10 code in the alphabetical index.</detail>
+    <id>118</id>
+    <name>MAPPING CONTEXT: ACQUIRED VERSUS CONGENITAL</name>
+    <objectId>118</objectId>
+    <principleId>016</principleId>
+    <sectionRef>Mapping SNOMED CT to ICD-10 Technical Specifications, 11.5 Mapping Context: Acquired versus Congenital </sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>This is considered a propensity to rather than an acute allergic reaction. Map to personal history of allergy.</detail>
+    <id>121</id>
+    <name>ALLERGIES AND SENSITIVITIES</name>
+    <objectId>121</objectId>
+    <principleId>019</principleId>
+    <sectionRef>Agreed at consensus management panel</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>When mapping a SNOMED CT concept which describes an injury or condition which results in loss of consciousness, only the accident or diagnosis code is required.  A target code for the loss of consciousness is not required as the only existing code in ICD-10 describes unconsciousness (coma).</detail>
+    <id>131</id>
+    <name>REPORTED HEAD INJURIES WITH LOSS OF CONSCIOUSNESS</name>
+    <objectId>131</objectId>
+    <principleId>029</principleId>
+    <sectionRef>Mapping Service Team Meeting discrepancy review 6 August 2013</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>An external cause code from Chapter XX is used in combination with a code from another chapter to add information, especially if the code instructs you to add such an additional code. The external cause code should always be sequenced AFTER the disease chapter code.&lt;br&gt;An external cause code from Chapter XX External causes of morbidity and mortality V01-Y98 is designed for the classification of: &lt;br&gt;• external events and circumstances which are the cause of injury (includes transport accidents)&lt;br&gt;• poisoning &lt;br&gt;• other adverse effects&lt;br&gt;If a map specialist assigns an ICD-10 code which requires an external cause code to provide the reason why it happened, and the information is not available in the description for the concept  to be mapped (for example, to classify the circumstances of an injury) then the map specialist must add the following map advice:&lt;br&gt;POSSIBLE REQUIREMENT FOR AN EXTERNAL CAUSE CODE</detail>
+    <id>125</id>
+    <name>POSSIBLE REQUIREMENT FOR AN EXTERNAL CAUSE CODE</name>
+    <objectId>125</objectId>
+    <principleId>023</principleId>
+    <sectionRef>WHO ICD-10 (2010) Online Training http://apps.who.int/classifications/apps/icd/icd10training/</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The map advice MAPPED FOLLOWING WHO GUIDANCE is utilized when assigning an ICD-10 target code based on conventions and assumptions in WHO guidance.</detail>
+    <id>106</id>
+    <name>MAPPED FOLLOWING WHO GUIDANCE</name>
+    <objectId>106</objectId>
+    <principleId>04</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>When mapping a concept which describes a fetus or newborn that has been affected by a maternal condition, including when this condition results in the death of the fetus or newborn, two codes are required– one for the effect on the fetus or newborn and the other code from ICD-10 block P00–P04 to show the cause. In ICD-10 the block P00–P04 is for Fetus and newborn affected by maternal factors and by complications of pregnancy, labor and delivery and the conditions in this block are the mother’s conditions which are used to show that a problem the mother may have had prior to pregnancy or a problem the mother incurred during the pregnancy, labor or delivery had an effect on the fetus or newborn.</detail>
+    <id>124</id>
+    <name>MAPPING PERINATAL CONDITIONS, INCLUDING FETAL DEATH, DUE TO MATERNAL FACTORS</name>
+    <objectId>124</objectId>
+    <principleId>022</principleId>
+    <sectionRef>http://apps.who.int/classifications/apps/icd/icd10training/ See appendix 2 for further information.</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>Rare congenital disorders with multiple, various manifestations often do not have an entry within the ICD-10 alphabetical index.  Because patients may exhibit some, but not all, of a particular syndrome’s typical features, the map will not list every ICD-10 code that could be found to comprise that syndrome.  Instead, for syndromes with no index entry in ICD-10, www.orphanet.com will be the code source of reference.  </detail>
+    <id>135</id>
+    <name>SYNDROMES</name>
+    <objectId>135</objectId>
+    <principleId>033</principleId>
+    <sectionRef>MST Meeting Minutes 20131211</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>When mapping a SNOMED CT concept, if the SNOMED Tree View represents a different meaning to ICD 10, the map advice ‘MAPPED FOLLOWING IHTSDO GUIDANCE’ should be assigned.  This is because the map specialist will assign a target code based on the information given within the SNOMED Tree View.  In the given example, SNOMED CT defines a villous adenoma as a benign neoplasm but ICD-10 classifies it as a neoplasm of uncertain behavior.</detail>
+    <id>128</id>
+    <name>MAPPED FOLLOWING IHTSDO GUIDANCE</name>
+    <objectId>128</objectId>
+    <principleId>026</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>When more than one site of fracture is mentioned within a three character category in Chapter S, code to the specific “multiple fractures? code at fourth character level within that category (usually fourth character .7 in categories S00–S99). See example #1. For multiple injuries of the same fourth character subcategory code, map to the site-specific code.  See example #2. When more than one body region is involved or for bilateral fractures of the same site, coding should be made to the relevant category of Injuries involving multiple body regions (T00–T06) as per explicit WHO Volume 2 instructions.</detail>
+    <id>132</id>
+    <name>MULTIPLE FRACTURES</name>
+    <objectId>132</objectId>
+    <principleId>030</principleId>
+    <sectionRef>ICD-10 Online Training (version 2010)</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The ICD-11 Beta Draft version is open and available to the public online at http://apps.who.int/classifications/icd11/browse/f/en.  However, the caveats specify the draft is: ?	not final,  ?	updated on a daily basis ?	not approved by WHO ?	not to be used for coding except for agreed field trials  Because of this statement, the ICD-11 Beta Draft is agreed to be used by the MST as a reference like any other (literature reviews, Orphanet, etc.).  It is another resource to offer direction for a particular concept. Because our map is to ICD-10 the ICD-10 Alphabetical Index will be followed along with the Tabular list and classification guidance in the first instance.</detail>
+    <id>138</id>
+    <name>USE OF ICD-11 IN REGARDS TO ICD-10 MAP</name>
+    <objectId>138</objectId>
+    <principleId>036</principleId>
+    <sectionRef>MST Meeting 20140424</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>An external cause code from Chapter XX is used with a code from another chapter, to add to the detail captured by the diagnosis code by giving the reason for the condition, especially in situations where the diagnosis code specifies to “use additional external cause code. The external cause code should always be sequenced AFTER the disease chapter code in a secondary position. An exception to this rule is when a SNOMED Concept is described as an event and maps to an external cause code. In this instance the map advice THIS IS AN EXTERNAL CAUSE CODE TO USE IN A SECONDARY POSITION should be added to identify the need to record a diagnosis code and sequencing rules apply.</detail>
+    <id>109</id>
+    <name>THIS IS AN EXTERNAL CAUSE CODE FOR USE IN A SECONDARY POSITION</name>
+    <objectId>109</objectId>
+    <principleId>07</principleId>
+    <sectionRef>http://apps.who.int/classifications/apps/icd/icd10training/ICD-10%20training/Start/index.html</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>For codes W00-Y34 ICD-10 provides characters to identify the place of occurrence of the external causes, where relevant. These are added as a fourth character to Chapter XX codes to record where the incident happened, with the exceptions of Neglect and abandonment (Y06), Other maltreatment (Y07), and  Legal intervention and Operations of war (Y35, Y36), which already have  a fourth character:&lt;br&gt;&lt;br&gt;0 -Home&lt;br&gt;1-	Residential institution&lt;br&gt;2-	School, other institution and public administrative area&lt;br&gt;3-	Sports and athletics area&lt;br&gt;4-	Street and highway&lt;br&gt;5-	Trade and service area&lt;br&gt;6-	Industrial and construction area&lt;br&gt;7-	Farm&lt;br&gt;8-	Other specified places&lt;br&gt;9-	Unspecified place&lt;br&gt;&lt;br&gt;Fourth character place of occurrence codes are not added to the Map but instead the Mapping Specialist selects Map POSSIBLE REQUIREMENT TO IDENTIFY PLACE OF OCCURRENCE.&lt;br&gt;Note: The following codes also do not use the Place of Occurrence code, having their own fourth character to be used instead: Transport accidents (V01-V99).</detail>
+    <id>105</id>
+    <name>POSSIBLE REQUIREMENT TO IDENTIFY PLACE OF OCCURRENCE</name>
+    <objectId>105</objectId>
+    <principleId>03</principleId>
+    <sectionRef>http://apps.who.int/classifications/apps/icd/icd10training/</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The addition of a map rule of ‘Current patient age’ allows identification in SNOMED CT that mapping to the ICD-10 target code is based on the actual chronological age of the patient.</detail>
+    <id>127</id>
+    <name>CURRENT PATIENT AGE</name>
+    <objectId>127</objectId>
+    <principleId>025</principleId>
+    <sectionRef>MST Minutes 09/11/2012</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>When SNOMED CT uses the phrase “and/or? within a concept description, the target code for both possibilities will be researched.  In the uncommon instance where the target codes for both possibilities are the same, the map will be completed with that specific code [example #1]. In the instance where the target codes for both possibilities conflict, the concept is not mappable [example #2]. Even if the two possible target codes are within the same ICD-10 category, the map is not mappable (i.e. the unspecified category code cannot be used) [example #2 continued].  </detail>
+    <id>133</id>
+    <name>MAPPING OF “AND/OR? CONCEPTS</name>
+    <objectId>133</objectId>
+    <principleId>031</principleId>
+    <sectionRef>MST Meeting Minutes 20130730</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>One of the definitions of ambiguity is discordance between a SNOMED CT definition and its synonyms.  Discordance is assessed relative to standard medical references.  Although confusing to a Mapping Specialist, the SNOMED CT definition itself is not truly ambiguous and the map for this concept will be completed.  However, the SNOMED CT term which is the source of the confusion will be flagged by the Mapping Team for Editorial Review with the expectation that the confusing term will be marked for demotion as a non-synonymous lexical tag. </detail>
+    <id>136</id>
+    <name>AMBIGUITY IN SYNONYMS</name>
+    <objectId>136</objectId>
+    <principleId>034</principleId>
+    <sectionRef>MST Meeting Minutes 20131211. Technical Implementation Guide sections 10 and 11</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>Map to one of the following: ?	Use one code for the same type of multiple injuries to the same body region instead of coding separate four character codes in a category for the different component injuries (usually fourth character .7 in categories S00–S99) ?	Different types of multiple injuries to the same body region (usually fourth character .7 in the last category of each block, i.e. S09, S19, S29, etc.) followed by the component injuries coded separately ?	Same type of multiple injuries to different body regions (T00–T05) followed by the component injuries coded separately.</detail>
+    <id>139</id>
+    <name>MULTIPLE INJURIES WITHIN THE SAME ICD-10 CATEGORY OR BLOCK</name>
+    <objectId>139</objectId>
+    <principleId>037</principleId>
+    <sectionRef>MST Meeting 20140424</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The map advice of THIS CODE IS NOT TO BE USED IN THE PRIMARY POSITION is to be added when the SNOMED concept maps to an ICD-10 code that would only be used in a secondary position. This circumstance is different from the current advice THIS IS AN EXTERNAL CAUSE CODE FOR USE IN A SECONDARY POSITION.</detail>
+    <id>113</id>
+    <name>THIS CODE IS NOT TO BE USED IN THE PRIMARY POSITION</name>
+    <objectId>113</objectId>
+    <principleId>011</principleId>
+    <sectionRef>ICD 10 2010 Volume 1 note at Z37.-</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>(1)When the concept maps to codes in categories O00 Ectopic pregnancy, O01 Hydatidiform mole, or O02 Other abnormal products of conception and if there is any associated complication then two codes are used – the first from either O00, O01 or O02 and the second from category O08. – Complications following abortion and ectopic and molar pregnancy for the complication.   (2)	When the concept maps to codes in categories O03 Spontaneous abortion, O04 Medical abortion, O05 Other abortion, and O06 Unspecified abortion there are 4th characters provided for these categories (O03–O06) to specify whether the abortion was incomplete or complete or unspecified and whether there were any complications.   Category O07 Failed attempted abortion has its own 4th characters.   For O03–O07 if the 4th character is a  .3 or .8 then an additional code from O08.3-O08.7 is required if the concept specifies the complication and adding the O08.3-O08.7 gives fuller details of the complication.</detail>
+    <id>141</id>
+    <name>USE OF O08.- IN ICD-10 MAPS FOR PREGNANCY WITH ABORTIVE OUTCOME WITH AN ASSOCIATED COMPLICATION</name>
+    <objectId>141</objectId>
+    <principleId>039</principleId>
+    <sectionRef>WHO ICD-10 (2010) Online Training http://apps.who.int/classifications/apps/icd/icd10training/http://apps.who.int/classifications/apps/icd/icd10training/</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>If the clinical finding, event, or situation represented by the SNOMED CT concept cannot be located in the ICD-10 Index, Volume 2, then a judgmental assignment of a code(s) must be made. The mapping specialist uses experience, logic, reason, precedent and research to form an opinion allowing a decision to be reached about which is the most appropriate ICD-10 code to assign as the target map.</detail>
+    <id>119</id>
+    <name>JUDGMENTAL ASSIGNMENT OF THE TARGET ICD-10 CODE</name>
+    <objectId>119</objectId>
+    <principleId>017</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>Codes in categories T31 Burns classified according to extent of body surface involved and T32 Corrosions classified according to extent of body surface involved capture information about the percentage of body surface that has been burned or corroded, but codes in these categories should only be used as the main condition if the specific site of the burn is unknown. However, they can be used as an additional code to add more detail to a diagnosis.&lt;br&gt;&lt;br&gt;The Mapping Specialist selects USE AS PRIMARY CODE ONLY IF SITE OF BURN UNSPECIFIED, OTHERWISE USE AS A SUPPLEMENTARY CODE WITH CATEGORIES T20-T25 or T29 (BURNS) map advice when mapping SNOMED concepts to codes in these categories.</detail>
+    <id>108</id>
+    <name>USE AS PRIMARY CODE ONLY IF SITE OF BURN UNSPECIFIED, OTHERWISE USE AS A SUPPLEMENTARY CODE WITH CATEGORIES T20-T25 or T29 (BURNS)</name>
+    <objectId>108</objectId>
+    <principleId>06</principleId>
+    <sectionRef>http://apps.who.int/classifications/apps/icd/icd10training/ICD-10%20training/Start/index.html</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>Mapping is to be performed according to WHO guidelines, even if those guidelines differ from country-specific guidelines.  WHO guidelines have the ultimate authority in the outcome of codes.  </detail>
+    <id>120</id>
+    <name>USE WHO GUIDANCE, NOT COUNTRY-SPECIFIC</name>
+    <objectId>120</objectId>
+    <principleId>018</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>WHO handles open wounds that may accompany injuries in various ways.  The index trail may lead to one code only, or the mapping specialist may need to use the index to find two separate codes to appropriately describe a concept.   </detail>
+    <id>130</id>
+    <name>OPEN WOUNDS ACCOMPANYING OTHER INJURIES</name>
+    <objectId>130</objectId>
+    <principleId>028</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The WHO says to assume that a poisoning is accidental when intent is not specified. Two Map advices are required on an external cause code in a second group for a poisoning assumed to be accidental:&lt;br&gt;MAPPED FOLLOWING WHO GUIDANCE&lt;br&gt;POSSIBLE REQUIREMENT TO IDENTIFY PLACE OF OCCURRENCE</detail>
+    <id>123</id>
+    <name>ADVICE REQUIRED FOR POISONING EXTERNAL CAUSE CODES</name>
+    <objectId>123</objectId>
+    <principleId>021</principleId>
+    <sectionRef>Mapping Service Team Meeting Minutes 20 November 2012</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>All source concepts representing neoplastic disorders will be mapped. Morphology mapping with ICD-O is out of scope for the MAP. An advice note will be recorded by the Mapping Specialist to denote a morphology code may be required for completeness. </detail>
+    <id>107</id>
+    <name>POSSIBLE REQUIREMENT FOR MORPHOLOGY CODE</name>
+    <objectId>107</objectId>
+    <principleId>05</principleId>
+    <sectionRef>ICD-10 Volume 2 page13- 2.4.1 Morphology of neoplasms. The morphology of neoplasms (pp.1177-1204) may be used if desired, as an additional code to classify the morphological type for neoplasms.</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>In certain circumstances, for a site-specific SNOMED concept, mapping can be completed to the 4th digit by the Mapping Specialist. To complete the code with a 5th digit requires additional clinical information.  In these cases, it is more useful to allow the user who has access to the clinical information to assign the 5th digit rather than the Mapping Specialist assigning either the .8 Other or .9 Site unspecified. See Example 1 and 2 below. However, this must not be confused with the more usual scenario where a concept that is general and does not specify the site maps to a target code in ICD-10 Chapter XIII (M that is not site-specific and requires a 5th character, and therefore it is correct to add the 5th digit .9 Site unspecified.     See Example 3.</detail>
+    <id>112</id>
+    <name>FIFTH CHARACTER REQUIRED TO FURTHER SPECIFY THE SITE</name>
+    <objectId>112</objectId>
+    <principleId>010</principleId>
+    <sectionRef>Mapping Service Team Meeting Minutes, 6th September 2012 , 27th September 2012</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The Mapping Service Team will not map SNOMED CT concepts to the supplementary Activity code and will not be providing guidance related to or including the Activity code. Assignment of the Activity code is based on country –specific rules with each region either not adopting the code (for example, in the UK) or following local conventions.</detail>
+    <id>117</id>
+    <name>ACTIVITY CODE</name>
+    <objectId>117</objectId>
+    <principleId>015</principleId>
+    <sectionRef>ICD-10 (2008) Online Training</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>If the source concept does not assert gender yet only gender restricted target codes are found within ICD-10, the map will be considered context dependent. The Mapping Specialist selects the gender in the Map Rule to add each gender separately. It is not necessary to add the map advice MAP IS CONTEXT DEPENDENT FOR GENDER since this advice is added automatically during QA checks. NC map category cases should not have any other map advice values except “DESCENDANTS NOT EXHAUSTIVELY  MAPPED? or “MAP IS CONTEXT DEPENDENT FOR GENDER?</detail>
+    <id>114</id>
+    <name>MAP IS CONTEXT DEPENDENT FOR GENDER</name>
+    <objectId>114</objectId>
+    <principleId>012</principleId>
+    <sectionRef>ICD-10 Alphabetical Index </sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>There are three different ways WHO classifies postoperative complication see ICD-10 Volume 2 page 130:  1.	Most body-system chapters contain categories usually at the end of the chapter for conditions that occur either as a consequence of specific procedures and techniques or as a result of the removal of an organ, e.g. postmastectomy lymphoedema syndrome, post-irradiation hypothyroidism. The index is a guide to the mapping specialist when assigning these codes   2.	Some conditions that may arise in the postprocedural period are not considered unique entities and are coded in the usual way, plus the addition of Y83–Y84 to identify the relationship to a procedure. 3.	Assign T80-T88 complication codes from Chapter XIX for certain complications   related to surgical and other procedures, e.g. surgical wound infections, mechanical complications of implanted devices, etc. If an external cause code does not add additional information than what is given in the Chapter XIX code, then only add external cause advice.  Conversely, if an external cause code adds additional information than what is given in the Chapter XIX code, then add the external cause code in addition to the Chapter XIX code.</detail>
+    <id>140</id>
+    <name>POSTOPERATIVE CONDITIONS/COMPLICATIONS</name>
+    <objectId>140</objectId>
+    <principleId>038</principleId>
+    <sectionRef>MST Meeting 20140427</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The dagger and asterisk classification is a dual coding system used to indicate the etiology and manifestation of a medical condition. The etiology and manifestation of conditions often arising together are delineated via explicit code pairs.  However, codes that have either a dagger or an asterisk can be used outside of an explicit pair.</detail>
+    <id>137</id>
+    <name>DAGGER AND ASTERISK</name>
+    <objectId>137</objectId>
+    <principleId>035</principleId>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>Bite injuries may or may not break the skin.  SNOMED CT has many concepts described as bite wounds that are not defined as open wounds.  WHO makes the assumption within ICD that all bites of animals and humans are open wounds.  Because WHO makes this assumption, MAPPED FOLLOWING WHO GUIDANCE advice is necessary when mapping these concepts. </detail>
+    <id>134</id>
+    <name>MAPPING OF ANIMAL BITES</name>
+    <objectId>134</objectId>
+    <principleId>032</principleId>
+    <sectionRef>MST Meeting Minutes 20131204</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>In ICD-10 Chapter XIII (‘M’) 5th characters are provided to add specificity to the 'site' of a particular condition. The wording at the beginning of Chapter XIII states that they are to be used 'With appropriate categories'. ICD-10 categories such as M70.2 Olecranon bursitis and M88.0 Paget's disease of skull do not require the addition of a 5th digit site code as they are site specific at the 4th character code, i.e. the site information is already captured in the 4 character code. The map advice MAPPED FOLLOWING WHO GUIDANCE is unnecessary.</detail>
+    <id>122</id>
+    <name>WHO GUIDANCE FOR MAPPING TO FOURTH CHARACTER ONLY AND  NOT FIFTH CHARACTER FOR SITE SPECIFIC TARGET ICD-10 CODES</name>
+    <objectId>122</objectId>
+    <principleId>020</principleId>
+    <sectionRef>WHO guidance see Appendix I for copy of email</sectionRef>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>WHO does not give direct guidance on sequencing of poisoning codes, manifestations, and external causes.  Each country has its own method.  Because external cause codes are optional, their position will be last. So, the Mapping Service Team will map the poisoning code first, any manifestation [if known], and lastly the external cause code. </detail>
+    <id>129</id>
+    <name>SEQUENCING OF POISONING CODES</name>
+    <objectId>129</objectId>
+    <principleId>027</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>The map advice of POSSIBLE REQUIREMENT FOR ADDITIONAL CODE TO FULLY DESCRIBE DISEASE OR CONDITION is to be added as a map advice. Use this map advice when the SNOMED concept maps to an ICD-10 code that has the Tabular instruction to “Use additional code, if desired, to identify…..? Note: There is separate advice for requirement to add an external cause code (see Principle 0007) and requirement for causative agent (see Principle 0008).</detail>
+    <id>115</id>
+    <name>POSSIBLE REQUIREMENT FOR ADDITIONAL CODE TO FULLY DESCRIBE DISEASE OR CONDITION</name>
+    <objectId>115</objectId>
+    <principleId>013</principleId>
+    <sectionRef/>
+  </mapPrinciple>
+  <mapPrinciple>
+    <detail>A SNOMED concept that is not fully defined by its SNOMED relationships, must be fully mapped to the definition in the Fully Specified Name and referred for re-defining to ensure the MAP is Understandable, Useful &amp; Reproducible.&lt;br&gt;•Tick the check box in the Notes section of the Mapping Tool for Flag for Map Lead.&lt;br&gt;•In the Notes section, type the following standard phrase (the search will be on the words “Incomplete definition? – so please type carefully):&lt;br&gt;Incomplete definition; modeling does not fully express its meaning.&lt;br&gt;Document which part of the definition is missing.&lt;br&gt;Following the partial map principle the SNOMED CT concept ID 191802004 Acute Alcoholic Intoxication in Alcoholism, in the example below, is not fully defined as alcoholism and is only defined as alcohol intoxication but the Map Specialist must fully code to the meaning expressed in the Fully Specified Name and flag for Map Lead using the standard phrase, noting down which part of the definition is missing. Therefore the map is two ICD-10 codes following WHO ICD-10 guidance for coding acute-on-chronic conditions (F10.0 and F10.2).</detail>
+    <id>116</id>
+    <name>HOW TO MAP PARTIALLY DEFINED SNOMED CT CONCEPTS</name>
+    <objectId>116</objectId>
+    <principleId>014</principleId>
+    <sectionRef>CliniClue Xplore:SctIntl-20120731</sectionRef>
+  </mapPrinciple>
+  <mapRefsetPattern>ComplexMap</mapRefsetPattern>
+  <mapRelationStyle>MAP_CATEGORY_STYLE</mapRelationStyle>
+  <mapRelation isAllowableForNullTarget="false" isComputed="true">
+    <abbreviation>none</abbreviation>
+    <id>39</id>
+    <name>MAP OF SOURCE CONCEPT IS CONTEXT DEPENDENT</name>
+    <terminologyId>447639009</terminologyId>
+  </mapRelation>
+  <mapRelation isAllowableForNullTarget="true" isComputed="false">
+    <abbreviation>Ambiguous WHO ICD-10 Code</abbreviation>
+    <id>42</id>
+    <name>MAPPING GUIDANCE FROM WHO IS AMBIGUOUS</name>
+    <terminologyId>447635003</terminologyId>
+  </mapRelation>
+  <mapRelation isAllowableForNullTarget="true" isComputed="false">
+    <abbreviation>Ambiguous SNOMED CT Concept</abbreviation>
+    <id>40</id>
+    <name>SOURCE SNOMED CONCEPT IS AMBIGUOUS</name>
+    <terminologyId>447640006</terminologyId>
+  </mapRelation>
+  <mapRelation isAllowableForNullTarget="false" isComputed="true">
+    <abbreviation>none</abbreviation>
+    <id>37</id>
+    <name>MAP SOURCE CONCEPT IS PROPERLY CLASSIFIED</name>
+    <terminologyId>447637006</terminologyId>
+  </mapRelation>
+  <mapRelation isAllowableForNullTarget="true" isComputed="false">
+    <abbreviation>Incomplete</abbreviation>
+    <id>41</id>
+    <name>SOURCE SNOMED CONCEPT IS INCOMPLETELY MODELED</name>
+    <terminologyId>447641005</terminologyId>
+  </mapRelation>
+  <mapRelation isAllowableForNullTarget="true" isComputed="false">
+    <abbreviation>Not Classifiable</abbreviation>
+    <id>38</id>
+    <name>MAP SOURCE CONCEPT CANNOT BE CLASSIFIED WITH AVAILABLE DATA</name>
+    <terminologyId>447638001</terminologyId>
+  </mapRelation>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>rda@ihtsdo.org</email>
+    <id>61</id>
+    <name>Rory Davidson</name>
+    <objectId>61</objectId>
+    <userName>rda</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>neil.mason4@hscic.gov.uk</email>
+    <id>78</id>
+    <name>Neil Mason</name>
+    <objectId>78</objectId>
+    <userName>nmason</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>sarah.mcdonagh@hscic.gov.uk</email>
+    <id>79</id>
+    <name>Sarah McDonagh</name>
+    <objectId>79</objectId>
+    <userName>smcdonagh</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>genevieve.cogman@hscic.gov.uk</email>
+    <id>77</id>
+    <name>Genevieve Cogman</name>
+    <objectId>77</objectId>
+    <userName>gcogman</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>nin@ihtsdo.org</email>
+    <id>60</id>
+    <name>Nicola Ingram</name>
+    <objectId>60</objectId>
+    <userName>nin</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>kli@ihtsdo.org</email>
+    <id>57</id>
+    <name>Krista Lilly</name>
+    <objectId>57</objectId>
+    <userName>kli</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>deborah_shapiro@hotmail.com</email>
+    <id>71</id>
+    <name>demo specialist1</name>
+    <objectId>71</objectId>
+    <userName>demo_specialist1</userName>
+  </mapSpecialist>
+  <mapSpecialist>
+    <applicationRole>VIEWER</applicationRole>
+    <email>dshapiro@wcinformatics.com</email>
+    <id>72</id>
+    <name>demo specialist2</name>
+    <objectId>72</objectId>
+    <userName>demo_specialist2</userName>
+  </mapSpecialist>
+  <name>SNOMED UK to ICD10</name>
+  <objectId>2</objectId>
+  <mapAgeRange>
+    <id>29</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>days</lowerUnits>
+    <lowerValue>-1</lowerValue>
+    <name>Pre-senile</name>
+    <objectId>29</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>65</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>28</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>65</lowerValue>
+    <name>Senile</name>
+    <objectId>28</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>-1</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>31</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>days</lowerUnits>
+    <lowerValue>-1</lowerValue>
+    <name>Perinatal</name>
+    <objectId>31</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>days</upperUnits>
+    <upperValue>7</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>30</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>-1</lowerValue>
+    <name>Childhood</name>
+    <objectId>30</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>19</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>32</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>12</lowerValue>
+    <name>Adolescence</name>
+    <objectId>32</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>19</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>33</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>days</lowerUnits>
+    <lowerValue>-1</lowerValue>
+    <name>Neonatal/newborn</name>
+    <objectId>33</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>days</upperUnits>
+    <upperValue>28</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>35</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>19</lowerValue>
+    <name>Adult</name>
+    <objectId>35</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>-1</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>34</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>-1</lowerValue>
+    <name>Infant</name>
+    <objectId>34</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>2</upperValue>
+  </mapAgeRange>
+  <mapAgeRange>
+    <id>36</id>
+    <lowerInclusive>true</lowerInclusive>
+    <lowerUnits>years</lowerUnits>
+    <lowerValue>2</lowerValue>
+    <name>Juvenile</name>
+    <objectId>36</objectId>
+    <upperInclusive>false</upperInclusive>
+    <upperUnits>years</upperUnits>
+    <upperValue>19</upperValue>
+  </mapAgeRange>
+  <projectSpecificAlgorithmHandlerClass>org.ihtsdo.otf.mapping.jpa.handlers.NonValidatingICD10ProjectSpecificAlgorithmHandler</projectSpecificAlgorithmHandlerClass>
+  <propagatedFlag>true</propagatedFlag>
+  <propagationDescendantThreshold>11</propagationDescendantThreshold>
+  <public>true</public>
+  <published>true</published>
+  <refSetId>999001921000000102</refSetId>
+  <refSetName>ICD-10 complex map reference set 5 character</refSetName>
+  <reportDefinition>
+    <description>Compares "specialist errors by type" monthly.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Specialist errors by type</diffReportDefinitionName>
+    <frequency>FIRST_OF_MONTH</frequency>
+    <id>32</id>
+    <name>Monthly specialist errors by type</name>
+    <objectId>32</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>MONTHLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts flagged for map lead review during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>11</id>
+    <name>Flagged for map lead review</name>
+    <objectId>11</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName  
+from map_records_AUD mr
+where mr.flagForMapLeadReview = 1
+and mr.mapProjectId =  :MAP_PROJECT_ID:
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE: ;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "flagged for editorial review" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Flagged for editorial review</diffReportDefinitionName>
+    <frequency>MONDAY</frequency>
+    <id>36</id>
+    <name>Weekly flagged for editorial review</name>
+    <objectId>36</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts flagged for editorial review during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>5</id>
+    <name>Flagged for editorial review</name>
+    <objectId>5</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName
+ from map_records_AUD mr
+ where mr.flagForEditorialReview = 1
+ and mr.mapProjectId = :MAP_PROJECT_ID:
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts flagged for consensus review during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>14</id>
+    <name>Flagged for consensus review</name>
+    <objectId>14</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName  
+from map_records_AUD mr
+where mr.flagForConsensusReview = 1
+and mr.mapProjectId =  :MAP_PROJECT_ID: 
+and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "principles applied" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Principles applied</diffReportDefinitionName>
+    <frequency>SUNDAY</frequency>
+    <id>34</id>
+    <name>Weekly principles applied</name>
+    <objectId>34</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts flagged for discrepancy review during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>10</id>
+    <name>Flagged for discrepancy review</name>
+    <objectId>10</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName  
+from feedback_conversations fc, map_records_AUD mr
+where fc.isDiscrepancyReview = 1
+and fc.terminologyId = mr.conceptId
+and mr.mapProjectId =  :MAP_PROJECT_ID: 
+and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts mapped with 'MAPPING GUIDANCE FROM WHO IS AMBIGUOUS' advice during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>6</id>
+    <name>Mapping guidance from WHO is ambiguous</name>
+    <objectId>6</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName
+ from map_records_AUD mr, map_entries_AUD me, map_relations rel
+ where mr.id = me.mapRecord_Id
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:  
+   and me.mapRelation_id = rel.id
+   and mr.mapProjectId = :MAP_PROJECT_ID:
+   and rel.name = 'MAPPING GUIDANCE FROM WHO IS AMBIGUOUS'
+group by itemId;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts mapped by specialists that were flagged as errors (by error) during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>16</id>
+    <name>Specialist errors by type</name>
+    <objectId>16</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct concat(mu.userName, ',  ', mapError) value, mr.conceptId itemId, mr.conceptName itemName 
+ from map_records_AUD mr, map_users mu, feedback_conversations fc, 
+      feedbacks f
+ where f.isError = '1' 
+   and fc.mapProjectId = :MAP_PROJECT_ID:
+   and f.feedbackConversation_id = fc.id 
+   and mr.owner_id = mu.id  
+   and fc.mapRecordId = mr.id
+  and f.timestamp &gt;= :EDITING_CYCLE_BEGIN_DATE:;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts with invalid target ids in the destination terminology.</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>27</id>
+    <name>Target code invalid</name>
+    <objectId>27</objectId>
+    <QACheck>true</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName
+from map_entries me, map_records mr
+where 
+mr.mapProjectId= :MAP_PROJECT_ID: and
+me.mapRecord_id = mr.id and 
+  (select defaultPreferredName
+   from concepts where terminology = ':DESTINATION_TERMINOLOGY:' 
+   and terminologyVersion = ':PREVIOUS_DESTINATION_TERMINOLOGY_VERSION:'
+   and me.targetId = terminologyId) 
+!=
+  (select defaultPreferredName
+   from concepts where terminology = ':DESTINATION_TERMINOLOGY:' 
+   and terminologyVersion = ':DESTINATION_TERMINOLOGY_VERSION:'
+   and me.targetId = terminologyId);</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports productivity of leads in resolving concepts with conflicts for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>DAILY</frequency>
+    <id>38</id>
+    <name>Lead productivity</name>
+    <objectId>38</objectId>
+    <QACheck>false</QACheck>
+    <query>select mu.userName value, mr.conceptId itemId, mr.conceptName itemName from map_records mr, map_projects mp, map_users mu 
+where mp.id = :MAP_PROJECT_ID: 
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:  
+ and mr.mapProjectId = mp.id
+  and mr.workflowStatus IN ('READY_FOR_PUBLICATION') 
+  and mu.userName != 'loader' 
+  and mr.owner_id = mu.id
+  and mr.lastModified &lt;= :TIMESTAMP: 
+group by mu.userName, mr.lastModified 
+ORDER BY 1,2;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "flagged for discrepancy review" concepts monthly.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Flagged for discrepancy review</diffReportDefinitionName>
+    <frequency>FIRST_OF_MONTH</frequency>
+    <id>31</id>
+    <name>Monthly flagged for discrepancy review</name>
+    <objectId>31</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>MONTHLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies active concepts that have been changed since they were last successfully mapped. Note: if the drip feed inactivates a concept, it does not require re-mapping and will not appear here (unless a future drip-feed re-activates it).</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>41</id>
+    <name>Concepts changed during the editing cycle since being edited</name>
+    <objectId>41</objectId>
+    <QACheck>true</QACheck>
+    <query>SELECT 'all' value, a.conceptId itemId, a.conceptName itemName FROM map_records a,
+(SELECT max(effectiveTime) effectiveTime, conceptId FROM
+ (SELECT effectiveTime, terminologyId conceptId FROM concepts
+  WHERE effectiveTime &gt;= date_add(now(), INTERVAL -1 MONTH)
+    AND terminology = ':SOURCE_TERMINOLOGY:' AND terminologyVersion=':SOURCE_TERMINOLOGY_VERSION:'
+  AND active = 1
+  UNION
+  SELECT a.effectiveTime, b.terminologyId
+  FROM descriptions a, concepts b
+  WHERE a.concept_id = b.id
+    AND a.effectiveTime &gt;= :EDITING_CYCLE_BEGIN_DATE:
+    AND a.terminology = ':SOURCE_TERMINOLOGY:' AND a.terminologyVersion=':SOURCE_TERMINOLOGY_VERSION:'
+    AND b.active = 1
+  UNION
+  SELECT a.effectiveTime, b.terminologyId
+  FROM relationships a, concepts b
+  WHERE a.sourceConcept_id = b.id
+    AND a.effectiveTime &gt;= :EDITING_CYCLE_BEGIN_DATE:
+    AND a.terminology = ':SOURCE_TERMINOLOGY:' AND a.terminologyVersion=':SOURCE_TERMINOLOGY_VERSION:'
+    AND b.active = 1
+ ) t
+ GROUP BY conceptId
+) b
+WHERE workflowStatus='READY_FOR_PUBLICATION'
+  AND mapProjectId = :MAP_PROJECT_ID:
+  AND from_unixtime(a.lastModified/1000) &lt;= b.effectiveTime
+  AND a.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  AND a.conceptId = b.conceptId;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts mapped with 'SOURCE SNOMED CONCEPT IS AMBIGUOUS' during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>7</id>
+    <name>Source SNOMED concept is ambiguous</name>
+    <objectId>7</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName
+ from map_records_AUD mr, map_entries_AUD me, map_relations rel
+ where mr.id = me.mapRecord_Id
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:  
+   and me.mapRelation_id = rel.id
+   and mr.mapProjectId = :MAP_PROJECT_ID:
+   and rel.name = 'SOURCE SNOMED CONCEPT IS AMBIGUOUS'
+group by itemId;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts mapped by map principle for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>19</id>
+    <name>Principles applied</name>
+    <objectId>19</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct concat(mp.principleId, ',  ', mp.name) value,  mr.conceptId itemId, mr.conceptName itemName 
+from map_principles mp, map_records_map_principles mrmp, map_records  mr
+where mrmp.mapPrinciples_id = mp.id
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:  
+  and mrmp.map_records_id = mr.id
+  and mr.mapProjectId = :MAP_PROJECT_ID:;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts in the workflow that still require specialist action for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>12</id>
+    <name>Requires specialist action</name>
+    <objectId>12</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, tr.terminologyId itemId, c.defaultPreferredName itemName
+from tracking_records tr, concepts c
+where tr.mapProjectId = :MAP_PROJECT_ID: 
+and tr.terminologyId = c.terminologyId 
+and tr.assignedUserCount &gt; 0
+and tr.userAndWorkflowStatusPairs not like '%CONFLICT_DETECTED%'
+and tr.userAndWorkflowStatusPairs not like '%REVIEW_NEEDED%';</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports on the overall state of workflow for all time.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>8</id>
+    <name>Workflow status in release</name>
+    <objectId>8</objectId>
+    <QACheck>false</QACheck>
+    <query>select concat('Ready for publication: ',cast(count(*) as char)) value, count(*) itemId, 'Count' itemName
+ from map_records mr
+ where workflowStatus = 'READY_FOR_PUBLICATION'
+ and mr.mapProjectId = :MAP_PROJECT_ID:
+ union
+select  concat('Published: ',count(*)) value, count(*) itemId, 'Count' itemName
+ from map_records mr
+ where workflowStatus = 'PUBLISHED'
+ and mr.mapProjectId = :MAP_PROJECT_ID: 
+ union
+select concat('In Progress: ',
+  (select count(*) from tracking_records tr, concepts c
+ where tr.mapProjectId = :MAP_PROJECT_ID:
+ and tr.terminologyId = c.terminologyId)) value, c.terminologyId itemId, c.defaultPreferredName itemName
+ from tracking_records tr, concepts c
+ where tr.mapProjectId = :MAP_PROJECT_ID:
+ and tr.terminologyId = c.terminologyId;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "total mapped" monthly.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Total mapped</diffReportDefinitionName>
+    <frequency>FIRST_OF_MONTH</frequency>
+    <id>30</id>
+    <name>Monthly total mapped</name>
+    <objectId>30</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>MONTHLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports information at release time about the state of workflow.  This report is generated by the "Begin Release" process rather than by query.  It is not auto-generated.</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>3</id>
+    <name>Release QA</name>
+    <objectId>3</objectId>
+    <QACheck>false</QACheck>
+    <query/>
+    <queryType>NONE</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports concepts and reasons for conflict for cases where specialist mapping lead to a conflict when compared.  Ignores cases where workflow exceptions exist because these are false conflicts.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>42</id>
+    <name>Reasons for conflict</name>
+    <objectId>42</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct reasonsForConflict value, mr.conceptId itemId, mr.conceptName itemName 
+from map_records_reasons mrr, map_records mr
+where mrr.id = mr.id
+  and mr.mapProjectId =  :MAP_PROJECT_ID: 
+  and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  and NOT EXISTS 
+   (select * from workflow_exceptions b
+    where mr.mapProjectId = b.mapProjectId
+        and mr.conceptId = b.terminologyId);</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports on total concepts mapped for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>13</id>
+    <name>Total mapped</name>
+    <objectId>13</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName  
+from map_records mr
+where mr.mapProjectId = :MAP_PROJECT_ID:
+ and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:
+and workflowStatus in ('READY_FOR_PUBLICATION');</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports on specialist productivity (by specialist) for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>DAILY</frequency>
+    <id>17</id>
+    <name>Specialist productivity</name>
+    <objectId>17</objectId>
+    <QACheck>false</QACheck>
+    <query>select mu.userName value, mr.conceptId itemId, mr.conceptName itemName 
+from map_records mr, map_projects mp, map_records_origin_ids mroi, map_records_AUD mra, map_users mu 
+  where mp.id = :MAP_PROJECT_ID: 
+  and mr.timestamp &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  and mra.mapProjectId = mp.id 
+  and mr.id = mroi.id and 
+  mroi.originIds = mra.id 
+  and mra.owner_id = mu.id 
+  and mr.workflowStatus IN ('READY_FOR_PUBLICATION') 
+  and mu.userName != 'loader' 
+  and mr.lastModified &lt;= :TIMESTAMP: 
+  group by mu.userName, mr.lastModified 
+  ORDER BY 1,2;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts mapped by specialists that were flagged as errors during the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>15</id>
+    <name>Specialist errors</name>
+    <objectId>15</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct mu.userName value, mr.conceptId itemId, mr.conceptName itemName 
+from map_records_AUD mr, map_users mu, feedback_conversations fc, 
+     feedbacks f
+where f.isError = '1' 
+  and fc.mapProjectId = :MAP_PROJECT_ID:
+  and f.feedbackConversation_id = fc.id 
+  and mr.owner_id = mu.id  
+  and fc.mapRecordId = mr.id
+  and f.timestamp &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  and mr.revtype != 2;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "flagged for map lead review" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Flagged for map lead review</diffReportDefinitionName>
+    <frequency>MONDAY</frequency>
+    <id>35</id>
+    <name>Weekly flagged for map lead review</name>
+    <objectId>35</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts with mappings to target ids with changed default preferred names in the latest version of the destination terminology.</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>26</id>
+    <name>Change in default preferred name</name>
+    <objectId>26</objectId>
+    <QACheck>true</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName
+from map_entries me, map_records mr
+where 
+mr.mapProjectId= :MAP_PROJECT_ID: and
+me.mapRecord_id = mr.id and 
+  (select defaultPreferredName
+   from concepts where terminology = ':DESTINATION_TERMINOLOGY:' 
+   and terminologyVersion = ':PREVIOUS_DESTINATION_TERMINOLOGY_VERSION:'
+   and me.targetId = terminologyId) 
+!=
+  (select defaultPreferredName
+   from concepts where terminology = ':DESTINATION_TERMINOLOGY:' 
+   and terminologyVersion = ':DESTINATION_TERMINOLOGY_VERSION:'
+   and me.targetId = terminologyId);</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports on concepts with conflicts mapped for the current editing cycle.</description>
+    <diffReport>false</diffReport>
+    <frequency>DAILY</frequency>
+    <id>69</id>
+    <name>Conflict cases</name>
+    <objectId>69</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, mr.conceptId itemId, mr.conceptName itemName  
+from map_records_AUD mr
+where mr.mapProjectId = :MAP_PROJECT_ID:
+and workflowStatus in ('CONFLICT_DETECTED')
+and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:
+and not exists
+  (select * from workflow_exceptions b
+   where mr.mapProjectId = b.mapProjectId
+     and mr.conceptId = b.terminologyId);</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "lead productivity" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Lead productivity</diffReportDefinitionName>
+    <frequency>MONDAY</frequency>
+    <id>39</id>
+    <name>Weekly lead productivity</name>
+    <objectId>39</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares specialist productivity reports daily.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Specialist productivity</diffReportDefinitionName>
+    <frequency>DAILY</frequency>
+    <id>25</id>
+    <name>Daily specialist productivity</name>
+    <objectId>25</objectId>
+    <QACheck>false</QACheck>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>DAILY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "specialist productivity" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Specialist productivity</diffReportDefinitionName>
+    <frequency>MONDAY</frequency>
+    <id>2</id>
+    <name>Weekly specialist productivity</name>
+    <objectId>2</objectId>
+    <QACheck>false</QACheck>
+    <query>select mu.userName value, mr.conceptId itemId, mr.conceptName itemName from map_records mr, map_projects mp, map_records_origin_ids mroi, map_records_AUD mra, map_users mu where mp.id = :MAP_PROJECT_ID: and mra.mapProjectId = mp.id and mr.id = mroi.id and mroi.originIds = mra.id and mra.owner_id = mu.id and mr.workflowStatus IN ('READY_FOR_PUBLICATION') and mu.userName != 'loader' and mr.lastModified &lt;= :TIMESTAMP: group by mu.userName, mr.lastModified ORDER BY 1,2;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Reports on the specialist error rate.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>20</id>
+    <name>Specialist error rate</name>
+    <objectId>20</objectId>
+    <QACheck>false</QACheck>
+    <query>select concat(total.userName,',  ', errors.mapError, ',  ', format(errors.ct*100/total.ct,2), '% (',  errors.ct, ',',  total.ct,')') value,
+  0 itemId, 'rate' itemName
+from 
+(select userName, mapError, count(*) ct from
+ (select distinct mu.userName, f.mapError, fc.terminologyId
+  from feedbacks f, map_users mu, map_records_AUD mr, feedback_conversations fc
+  where isError = '1' and mr.revtype != 2
+  and f.feedbackConversation_id = fc.id
+  and f.timestamp &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  and f.timestamp &lt;= :TIMESTAMP:
+  and fc.mapRecordId = mr.id
+  and fc.mapProjectId = :MAP_PROJECT_ID:
+  and mr.mapProjectId = :MAP_PROJECT_ID:
+  and mu.id = mr.owner_id) a
+  group by userName, mapError
+) errors,
+ (select mu.userName,
+  count(distinct mr.conceptId) ct
+  from map_records mr, map_records_origin_ids mroi, map_records_AUD mra, map_users mu
+  where mr.id = mroi.id
+  and mroi.originIds = mra.id
+  and mra.owner_id = mu.id
+  and mr.workflowStatus IN ('READY_FOR_PUBLICATION')
+  and mu.username != 'loader'
+  and mr.lastModified &gt;= :EDITING_CYCLE_BEGIN_DATE:
+  and mr.lastModified &lt;= :TIMESTAMP:
+  and mr.mapProjectId = :MAP_PROJECT_ID:
+  group by mu.userName) total
+where errors.userName = total.userName;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts with mappings to target ids with new exclusion terms in the latest version of the destination terminology.</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>40</id>
+    <name>Change in exclusion terms</name>
+    <objectId>40</objectId>
+    <QACheck>true</QACheck>
+    <query>select distinct 'all' value, conceptId itemId, conceptName itemName
+from map_records a, map_entries me,
+ (SELECT a.terminologyId
+ FROM concepts a, descriptions b
+  WHERE b.typeId = 
+   (SELECT terminologyId FROM concepts c where defaultPreferredName='Exclusion'
+       AND c.terminology = ':DESTINATION_TERMINOLOGY:' 
+       AND terminologyVersion = ':DESTINATION_TERMINOLOGY_VERSION:')
+   AND a.id = b.concept_id
+ AND a.active = 1 AND b.active = 1
+   AND a.terminology = ':DESTINATION_TERMINOLOGY:'
+ AND b.terminologyVersion = ':DESTINATION_TERMINOLOGY_VERSION:'
+   AND NOT EXISTS
+    (SELECT * FROM descriptions d
+     WHERE b.terminologyId = d.terminologyId
+       AND d.terminology =':DESTINATION_TERMINOLOGY:' 
+       AND d.terminologyVersion = ':PREVIOUS_DESTINATION_TERMINOLOGY_VERSION:'
+       AND d.typeId =
+     (SELECT terminologyId FROM concepts WHERE defaultPreferredName='Exclusion'
+            AND terminology =':DESTINATION_TERMINOLOGY:' 
+            AND terminologyVersion = ':PREVIOUS_DESTINATION_TERMINOLOGY_VERSION:'))
+ ) new
+WHERE a.id = me.mapRecord_id
+  AND mapProjectId = :MAP_PROJECT_ID:
+  AND me.targetId = new.terminologyId;</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts with mappings to target ids with changed siblings in the latest version of the destination terminology.</description>
+    <diffReport>false</diffReport>
+    <frequency>ON_DEMAND</frequency>
+    <id>29</id>
+    <name>Change in siblings</name>
+    <objectId>29</objectId>
+    <QACheck>true</QACheck>
+    <query>select 'all' value, conceptId itemId, conceptName itemName
+from map_records a, (select a.terminologyId self, b.terminologyId sib
+from tree_positions a, tree_positions b
+where a.terminology = 'ICD10'
+   and a.terminologyVersion = '2015'
+   and b.terminology = a.terminology
+   and b.terminologyVersion = a.terminologyVersion 
+   and a.ancestorPath = b.ancestorPath
+   and a.terminologyId != b.terminologyId) b
+where mapProjectId = :MAP_PROJECT_ID:
+and a.conceptId=b.self and NOT EXISTS
+(select *
+from tree_positions c, tree_positions d
+where c.terminology = 'ICD10'
+   and c.terminologyVersion = '2010'
+   and d.terminology = c.terminology
+   and d.terminologyVersion = c.terminologyVersion 
+   and c.ancestorPath = d.ancestorPath
+   and c.terminologyId != d.terminologyId
+   and b.self = c.terminologyId and b.sib = d.terminologyId);</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Compares "specialist errors by type" on a weekly basis.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Specialist errors by type</diffReportDefinitionName>
+    <frequency>MONDAY</frequency>
+    <id>33</id>
+    <name>Weekly specialist errors by type</name>
+    <objectId>33</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>WEEKLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Report of monthly changes in conflict cases for the editing cycle.</description>
+    <diffReport>true</diffReport>
+    <diffReportDefinitionName>Conflict cases</diffReportDefinitionName>
+    <frequency>FIRST_OF_MONTH</frequency>
+    <id>70</id>
+    <name>Monthly conflict cases</name>
+    <objectId>70</objectId>
+    <QACheck>false</QACheck>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>LEAD</roleRequired>
+    <timePeriod>MONTHLY</timePeriod>
+  </reportDefinition>
+  <reportDefinition>
+    <description>Identifies concepts that are currently available for conflict resolution.  This information can also be found in the available work widget.</description>
+    <diffReport>false</diffReport>
+    <frequency>MONDAY</frequency>
+    <id>9</id>
+    <name>Available for conflict resolution</name>
+    <objectId>9</objectId>
+    <QACheck>false</QACheck>
+    <query>select distinct 'all' value, tr.terminologyId itemId, c.defaultPreferredName itemName
+from tracking_records tr, concepts c
+where tr.mapProjectId = :MAP_PROJECT_ID: 
+and tr.terminologyId = c.terminologyId
+and  tr.userAndWorkflowStatusPairs LIKE '%CONFLICT_DETECTED%'
+and  tr.userAndWorkflowStatusPairs NOT LIKE '%CONFLICT_RESOLVED%'
+and  tr.userAndWorkflowStatusPairs NOT LIKE '%CONFLICT_IN_PROGRESS%'
+and  tr.userAndWorkflowStatusPairs NOT LIKE '%CONFLICT_NEW%';</query>
+    <queryType>SQL</queryType>
+    <resultType>CONCEPT</resultType>
+    <roleRequired>SPECIALIST</roleRequired>
+  </reportDefinition>
+  <ruleBased>true</ruleBased>
+  <scopeDescendantsFlag>true</scopeDescendantsFlag>
+  <scopeExcludedDescendantsFlag>false</scopeExcludedDescendantsFlag>
+  <sourceTerminology>SNOMEDCT</sourceTerminology>
+  <sourceTerminologyVersion>latest</sourceTerminologyVersion>
+  <workflowType>CONFLICT_PROJECT</workflowType>
+</mapProject>

@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='windows-1252'?>
+
+<!--
+    TODO define vocabulary identification
+    PUBLIC ID: -//vendor//vocabulary//EN
+    SYSTEM ID: http://server/path/volume1.dtd
+
+-->
+
+<!--
+    An example how to use this DTD from your XML document:
+
+    <?xml version="1.0"?>
+
+    <!DOCTYPE Volume SYSTEM "volume1.dtd">
+
+    <Volume>
+    ...
+    </Volume>
+-->
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Volume (Part)*>
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Part (Chapter)*>
+<!ATTLIST Part
+    description CDATA #IMPLIED
+    number CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Chapter (Subsection|PseudoSection)*>
+<!ATTLIST Chapter
+    Guid CDATA #IMPLIED
+    description CDATA #IMPLIED
+    value CDATA #IMPLIED
+    Range CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Subsection (RangeItem|Entry|SectionNotes|Catagory|PseudoSection)*>
+<!ATTLIST Subsection
+    Guid CDATA #IMPLIED
+    Range CDATA #IMPLIED
+    name CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT RangeItem EMPTY>
+<!ATTLIST RangeItem
+    value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Entry EMPTY>
+<!ATTLIST Entry
+    Code CDATA #IMPLIED
+    Description CDATA #IMPLIED
+    Guid CDATA #IMPLIED
+    Type CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT SectionNotes (Exclude|Note|Include|NoteAt|SeeAlso|PseudoNote)*>
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Exclude EMPTY>
+<!ATTLIST Exclude
+    Value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Note EMPTY>
+<!ATTLIST Note
+    Value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Catagory (CatagoryEntry|SectionNotes)*>
+<!ATTLIST Catagory
+    Code CDATA #IMPLIED
+    Description CDATA #IMPLIED
+    Guid CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT CatagoryEntry (SectionNotes)*>
+<!ATTLIST CatagoryEntry
+    Code CDATA #IMPLIED
+    Description CDATA #IMPLIED
+    Guid CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT Include EMPTY>
+<!ATTLIST Include
+    Value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT NoteAt EMPTY>
+<!ATTLIST NoteAt
+    Value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT SeeAlso EMPTY>
+<!ATTLIST SeeAlso
+    Value CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT PseudoSection (Catagory)*>
+<!ATTLIST PseudoSection
+    Name CDATA #IMPLIED
+  >
+
+<!--- Put your DTDDoc comment here. -->
+<!ELEMENT PseudoNote EMPTY>
+<!ATTLIST PseudoNote
+    Value CDATA #IMPLIED
+  >

@@ -1,0 +1,50 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- Module Metadata -->
+  <parent>
+    <groupId>org.ihtsdo.otf.mapping</groupId>
+    <artifactId>mapping-parent</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <relativePath>../../parent</relativePath>
+  </parent>
+
+  <artifactId>mapping-admin-updatedb</artifactId>
+  <name>OTF RF2 Admin Update Db</name>
+  <description>OTF RF2 Administrator Tool to Update the Database</description>
+  <packaging>pom</packaging>
+
+  <profiles>
+
+    <!-- Activated by run.config setting -->
+    <profile>
+      <id>Updatedb</id>
+      <activation>
+        <property>
+          <name>run.config</name>
+        </property>
+      </activation>
+      <build>
+        <plugins>
+
+          <!-- Update the database, specify -Drun.config=... -->
+          <plugin>
+            <groupId>org.ihtsdo.otf.mapping</groupId>
+            <artifactId>mapping-admin-mojo</artifactId>
+            <executions>
+              <execution>
+                <id>updatedb</id>
+                <phase>package</phase>
+                <goals>
+                  <goal>updatedb</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+
+  </profiles>
+</project>
